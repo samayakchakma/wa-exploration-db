@@ -1,0 +1,142 @@
+﻿CODE,LABEL,DESCRIPTION,PATTERN,PAT_SIZE,PAT_DENSITY,PAT_THICKNESS,COLOR,BACK_COLOR
+precollar,precollar,precollar,,,,,RGB,N
+Qa,Qa,Alluvium,,,,,RGB208,N
+Qa1,Qa1,"Sand, alluvium",,,,,RGB208,N
+Qd,Qd,"Dune sands, Quaternary, Sand, ferruginous pisoliths, silcrete nodules, rock fragments",,,,,RG251B173,N
+Qdlu,Qdlu,"Lunette, Quaternary",,,,,RG52B163,N
+Ql,Ql,"Lacustrine sediments",,,,,R222G237B222,N
+Qs,Qs,"Orange-red feldspathic micaceous sand",,,,,R252G242B204,N
+Cza,Cza,Alluvium,,,,,R242GB184,N
+Czc,Czc,Colluvium,,,,,R242G222B143,N
+Czg,Czg,Gossan,,,,,R244G210B77,N
+Czik,Czik,"Oakover Formation",,,,,R194G237B224,N
+Czk,Czk,Calcrete,,,,,RG247B150,N
+Czl,Czl,"Ferruginous duricrust",,,,,R244G210B77,N
+Czo,Czo,Saprolite,,,,,R244G210B77,N
+Czs,Czs,"Sand, ferruginous pisoliths, silcrete nodules, rock fragments, Cainozoic",,,,,R252G242B204,N
+Czz,Czz,Silcrete,,,,,R252G242B214,N
+Kb,Kb,"Broome Sandstone",,,,,R148GB144,N
+Ksak,Ksak,"Anketell Formation",,,,,R148GB144,N
+Ksfr,Ksfr,"Frezier Sandstone",,,,,R148GB144,N
+Kspa,Kspa,"Parda Formation",,,,,R148GB144,N
+Ja,Ja,"Alexander Formation",,,,,R153GB189,N
+Jj,Jj,"Jarlemai Siltstone",,,,,R153GB189,N
+JKsc,JKsc,"Callawa Formation",,,,,R153GB189,N
+Jw,Jw,"Wallal Sandstone",,,,,R153GB189,N
+Pg,Pg,"Grant Group, Permian",,,,,R65G218B,N
+PPa,Psp,"Conglomerate, Permian",,,,,R65G218B,N
+PPc,Psp,"Clays, varved, Permian",,,,,R65G218B,N
+PPq,Psp,"Quartz arenite, Permian",,,,,R65G218B,N
+PPs,Psp,"Sandstone, undifferentiated, Permian",,,,,R65G218B,N
+Psa,Psa,"Conglomerate, Permian",,,,,R65G218B,N
+Psc,Psc,"Clays (varved or otherwise), Permian",,,,,R65G218B,N
+Psg,Psg,"Grant Group?",,,,,R65G218B,N
+Pslt,Pslt,"Triwhite Sandstone",,,,,R65G218B,N
+Psno,Psno,"Noonkanbah Formation",,,,,R65G218B,N
+Psp,Psp,"Paterson Formation",,,,,R65G218B,N
+Pspo,Pspo,"Poole Sandstone",,,,,R65G218B,N
+Pspo/JKsc,Pspo/JKsc,"Permian-Jurassic undifferentiated",,,,,R65G218B,N
+Sc,Sc,"Carribuddy Group, Silurian",,,,,R155G158B238,N
+On,On,"Nita Formation, Ordovician",,,,,R217G186B,N
+Oo,Oo,"Goldwyer Formation, Ordovician",,,,,R217G186B,N
+N,N,"Chlorite schist, Lamil Group",,,,,R204G158B112,N
+N1,N1,"Metasediment, Lamil Group",,,,,R204G158B112,N
+N2,N2,"Weathered bedrock",,,,,R204G158B112,N
+Nd,Nd,"Dolerite intrusive, Neoproterozoic",,,,,R129G94B,N
+Nd1,Nd1,"Gabbro, Neoproterozoic",,,,,R129G94B,N
+Ng,Ng,"Gabbro, Neoproterozoic",,,,,R129G94B,N
+Ngc,Ngc,"Mt Crofton Granite",,,,,RG138B149,N
+Ngc1,Ngc1,"Granite, Neoproterozoic",,,,,RG138B149,N
+Ngc2,Ngc2,"Felsic granite, Neoproterozoic",,,,,RG138B149,N
+Ngd,Ngd,"Granodiorite, Rudall Complex",,,,,RG138B149,N
+Nlap,Nlap,"Hard siltstone, Puntapunta Formation",,,,,R204G158B112,N
+Nltb,Nltb,"Broadhurst Formation, Neoproterozoic",,,,,R204G158B112,N
+Nlyp,Nlyp,"Pindinyah Formation, Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+Nlyw,Nlyw,"Waroogunyah Formation, Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+Nm,Nm,"Monzonite, Neoproterozoic",,,,,RG138B149,N
+Nm1,Nm1,"Monzodiorite, Neoproterozoic",,,,,RG138B149,N
+Nsat,NYm,"Telfer Formation, Neoproterozoic",,,,,R204G158B112,N
+Nsaw,Nsaw,"Quartzite, Wilki Formation",,,,,R204G158B112,N
+Nsaw2,Nsaw2,"Dolomite, calcarenite",,,,,R204G158B112,N
+Nspt,Nspt,"Tchukardine Formation, Disappointment Group, Neoproterozoic",,,,,R204G158B112,N
+Nstb,Nstb,"Broadhurst Formation, Neoproterozoic",,,,,R204G158B112,N
+Nsy,Nsy,"Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+Nsyb,Nsyb,"Brownrigg Formation, Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+Nsyo,Nsyo,"Googhenama Formation, Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+Nsyw,Nsyw,"Wongarlong Formation, Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+NTy,NTy,"Tarcunyah Group, Neoproterozoic",,,,,R204G158B112,N
+NY,NY,"Yeneena Supergroup undifferentiated, Neoproterozoic",,,,,R204G158B112,N
+NYb,NYb,"Broadhurst Formation, Neoproterozoic",,,,,R204G158B112,N
+NYc,NYc,"Coolbro Sandstone, Neoproterozoic",,,,,R204G158B112,N
+NYi,NYi,"Isdell Formation, Neoproterozoic",,,,,R204G158B112,N
+NYk,NYk,"Karara Formation, Neoproterozoic",,,,,R204G158B112,N
+NYm,NYm,"Malu Formation, Neoproterozoic",,,,,R204G158B112,N
+NYp,NYp,"Puntapunta Formation, Neoproterozoic",,,,,R204G158B112,N
+NYt,NYt,"Throssell Range Group, Neoproterozoic",,,,,R204G158B112,N
+NYw,NYw,"Wilki Formation, Neoproterozoic",,,,,R204G158B112,N
+NYx,NYx,"Yeneena Supergroup undifferentiated, Neoproterozoic",,,,,R204G158B112,N
+Pgo,Pgo,"Mt Crofton Granite",,,,,RG138B149,N
+Pgo1,Pgo1,"Granite unnamed, Anketell Shelf",,,,,RG138B149,N
+Pgr,Pgr,"O'Callaghan Granite",,,,,RG138B149,N
+PH,PH,"Karara Formation, Neoproterozoic",,,,,R204G158B112,N
+PK,PK,"Karara Formation, Neoproterozoic",,,,,R204G158B112,N
+PYc,NYc,"Coolbro Sandstone, Neoproterozoic",,,,,R204G158B112,N
+PYg,NYc,"Coolbro Sandstone-Googhenama Formation undifferentiated, Neoproterozoic",,,,,R204G158B112,N
+Sap1,Sap1,"Saprolite in dolerite",,,,,R129G94B,N
+Sap2,Sap2,"Saprolite in gabbro",,,,,R129G94B,N
+Sap3,Sap3,"Saprolite in Broadhurst Formation",,,,,R204G158B112,N
+Sap4,Sap4,"Saprolite in Malu Formation",,,,,R204G158B112,N
+Sap5,Sap5,"Saprolite in Coolbro Sandstone",,,,,R204G158B112,N
+Lnr2,Lnr2,"Orthogneiss, schist, amphibolite, meta-mafics, Rudall Complex",,,,,R166G127B99,N
+Lnr4,Lnr4,"Quartzite, psammitic gneiss, Rudall Complex",,,,,R166G127B100,N
+MRa,MRa,"Rudall Complex",,,,,R137G90B68,N
+Pa,Pa,"Amphibolite, Rudall Complex",,,,,G76B115,N
+Pae,Pae,"Aplite, Rudall Complex",,,,,R137G90B68,N
+PBe,Pb,"Basalt, Rudall Complex",,,,,G76B115,N
+Pc,Pc,"Graphite shist, Rudall Complex",,,,,R137G112B68,N
+Pcs,Pcs,"Calc-silicate, Rudall Complex",,,,,R137G112B68,N
+Pd,Pd,"Dolerite, Rudall Complex",,,,,G76B115,N
+Pdq,Pdq,"Quartz dolerite, Rudall Complex",,,,,G76B115,N
+Pe,Pe,"Mica-quartz schist, Rudall Complex",,,,,R166G127B100,N
+Pge,Pge,"Pegmatite, Rudall Complex",,,,,RG219B217,N
+Pgg,Pgg,"Granitoid gneiss, Rudall Complex",,,,,RG219B217,N
+Pgo2Pu,Pgo2Pu,"Granodiorite-ultrabasic, undifferentiated, Rudall Complex",,,,,RG219B217,N
+Pgr2,Pgr2,"Granite, Rudall Complex",,,,,RG219B217,N
+Pgrz,Pgrz,"Alkali feldspar granite, Rudall Complex",,,,,RG219B217,N
+Pgt,Pgt,"Tonalite, Rudall Complex",,,,,RG219B217,N
+Pi,Pi,"Quartzite (meta-chert), Rudall Complex",,,,,R137G112B68,N
+Pih,Pih,"Quartz-hematite rock (BIF), Rudall Complex",,,,,R137G112B68,N
+Pim,Pim,"Quartz-magnetite rock (BIF), Rudall Complex",,,,,R137G112B68,N
+Pk1,Pk1,"Carbonate rock, Rudall Complex",,,,,R137G112B68,N
+Pl,Pl,"Chlorite schist, Rudall Complex",,,,,G76B115,N
+"Pm ","Pm ","Metamorphic rock",,,,,R137G90B68,N
+Pmy,Pmy,"Mylonite, Rudall Complex",,,,,R137G90B68,N
+Pns,Pns,"Gneiss, Rudall Complex",,,,,R137G90B68,N
+Pnx,Pnx,"Rudall Complex",,,,,R137G90B68,N
+Pog,Pog,"Gabbro, Rudall Complex",,,,,G76B115,N
+Pp,Pp,"Shale, pelite, Rudall Complex",,,,,R137G112B68,N
+Ppg,Ppg,"Pug/fault gouge, Rudall Complex",,,,,R137G90B68,N
+Pq,Pq,"Quartzite, Rudall Complex",,,,,R166G127B100,N
+Pq1,Pq1,"Quartz, Rudall Complex",,,,,R166G127B100,N
+Pqt,Pqt,"Quartz-feldspar rock, Rudall Complex",,,,,R137G90B68,N
+Pqv,Pqv,"Quartz vein, Rudall Complex",,,,,R137G90B68,N
+Ps,Ps,"Quartz-mica schist, Rudall Complex",,,,,R166G127B100,N
+Psa1,Psa1,"Psammite, Rudall Complex",,,,,R166G127B100,N
+Psc1,Psc1,"Clay, Rudall Complex",,,,,R137G90B68,N
+Psp1,Psp1,"Psammopelite, Rudall Complex",,,,,R166G127B100,N
+Psp1Pq,PspPq,"Psammopelite and quartzite, Rudall Complex",,,,,R166G127B100,N
+Pss(Ps),Ps,"Quartz-mica schist, Rudall Complex",,,,,R166G127B100,N
+Pst,Pst,"Schist, Rudall Complex",,,,,R137G90B68,N
+Pu,Pu,"Ultrabasic, undifferentiated, Rudall Complex",,,,,G76B115,N
+Puc,Puc,"Talc-chlorite rock, Rudall Complex",,,,,G76B115,N
+Put,Put,"Talc rock, Rudall Complex",,,,,G76B115,N
+Puz,Puz,"Tremolite rock, Rudall Complex",,,,,G76B115,N
+Pw,Pw,"""Silky"" graphitic mica schist, Rudall Complex",,,,,R137G112B68,N
+Px,Px,"Breccia, Rudall Complex",,,,,R137G90B68,N
+Qz,Qz,"Quartz, Rudall Complex",,,,,RGB,N
+Sap6,Sap6,"Saprolite in Rudall Complex",,,,,R137G90B68,N
+Sap7,Sap7,"Saprolite in amphibolite",,,,,G76B115,N
+Ab,Ab,"Basalt, Archaean",,,,,G166B92,N
+Ad,Ad,"Dolerite, Archean",,,,,G166B92,N
+Agg,Agg,"Gregory Range Suite, Archean",,,,,R205G102B153,N
+Awfh,Awfh,"Fortescue Group, Archean",,,,,R245G162B122,N
