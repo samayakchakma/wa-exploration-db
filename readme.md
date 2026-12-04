@@ -1,86 +1,136 @@
-wa-exploration-db
+\# wa-exploration-db
 
 
 
-drillhole data from the Paterson region in WA -> cleaned it in python -> put it in a sqlite database -> made a 3d geological model with gempy
+Drillhole data from the Paterson region of WA → cleaned in Python → loaded into a SQLite database → 3D geological model in GemPy.
 
 
 
-still working on it lol (see todo at the bottom)
+Still a work in progress (see the to-do list at the bottom).
 
 
 
-3d model
+!\[3D model](images/model\_3d.png)
 
 
 
-what it is
+\## Quick links
 
 
 
-the dataset is the Paterson drillhole database from Geoscience Australia (Roach, 2009, GA Record 2009/031). its about 6,500 holes all over the Paterson region so i picked one compact area to model: Mt Sears, an old uranium prospect (Idemitsu/Uranerz JV), around 22.26 S, 122.31 E
+\*\*Notebooks\*\*
 
 
 
-249 holes, 248 with geology logs
+| Notebook | GitHub | nbviewer (faster, better rendering) |
 
-902 logged intervals
+|---|---|---|
 
-about 9 x 9.5 km
+| 01 – Explore and filter | \[view](notebooks/01\_explore\_and\_filter.ipynb) | \[open](https://nbviewer.org/github/samayakchakma/wa-exploration-db/blob/main/notebooks/01\_explore\_and\_filter.ipynb) |
 
-notebooks
+| 02 – Clean and build database | \[view](notebooks/02\_clean\_and\_database.ipynb) | \[open](https://nbviewer.org/github/samayakchakma/wa-exploration-db/blob/main/notebooks/02\_clean\_and\_database.ipynb) |
 
-01\_explore\_and\_filter - looked through the whole dataset, found some data issues (same project spelled 2 ways, a couple of holes with bad coordinates etc), picked mt sears and filtered to it
-
-02\_clean\_and\_database - cleaned stuff up, grouped the rock units, worked out cover thickness (depth to bedrock) for each hole, made the sqlite database (collar, geology, rock\_codes tables) + some sql queries
-
-03\_gempy\_model - pulled the contacts out of the drillhole logs, converted them to x/y/z (angled holes need trig), built the model in gempy, added topography from the collar elevations
-
-model units (top to bottom)
-
-Cainozoic - sand, alluvium, duricrust
-
-Permian - Paterson Formation
-
-Rudall Complex
-
-Throssell Range Group
+| 03 – GemPy 3D model | \[view](notebooks/03\_gempy\_model.ipynb) | \[open](https://nbviewer.org/github/samayakchakma/wa-exploration-db/blob/main/notebooks/03\_gempy\_model.ipynb) |
 
 
 
-the Rudall is older but sits on top of the Throssell in 22 holes so theres a thrust. it dips about 13 degrees to the SW. the cover on top is basically flat and pretty thin (the permian is only \~6 m thick on average and missing in a lot of holes)
+\*\*Interactive 3D models\*\* (open in your browser, then drag to rotate and scroll to zoom)
 
 
 
-pics
+\- \[Plotly model: surfaces, drillholes and intrusives](https://htmlpreview.github.io/?https://github.com/samayakchakma/wa-exploration-db/blob/main/outputs/mt\_sears\_3d\_plotly.html)
 
-cross section	geological map
-
-images/section\_ew.png	images/geological\_map.png
+\- \[PyVista model: surfaces and drillholes](https://htmlpreview.github.io/?https://github.com/samayakchakma/wa-exploration-db/blob/main/outputs/mt\_sears\_3d\_pyvista.html)
 
 
 
-the interactive 3d models are in outputs/ (pyvista one and plotly one). github doesnt show html files so download them and open in a browser
+If a link is slow or blank, download the file from the \[`outputs`](outputs/) folder and open it in a browser.
 
 
 
-running it
+\## About the data
+
+
+
+The data is the Paterson drillhole database from Geoscience Australia (Roach, 2009, GA Record 2009/031), about 6,500 holes across the Paterson region. That's way too spread out for one model, so I picked one compact area: \*\*Mt Sears\*\*, an old uranium prospect drilled by the Idemitsu/Uranerz JV, at around 22.26° S, 122.31° E.
+
+
+
+\- 249 holes, 248 with geology logs
+
+\- 902 logged intervals
+
+\- about 9 × 9.5 km
+
+
+
+\## What each notebook does
+
+
+
+1\. \*\*Explore and filter:\*\* went through the whole dataset, found some data issues (the same project spelled two ways, a couple of holes with bad coordinates), picked Mt Sears and filtered to it.
+
+2\. \*\*Clean and build database:\*\* filled in missing hole types, grouped the rock units, worked out cover thickness (depth to bedrock) for each hole, and built the SQLite database (`collar`, `geology`, `rock\_codes`) with some SQL queries.
+
+3\. \*\*GemPy model:\*\* pulled the unit contacts out of the drillhole logs, converted them to x/y/z (angled holes need trig), built the model in GemPy, and added topography from the collar elevations.
+
+
+
+\## Model units (top to bottom)
+
+
+
+\- \*\*Cainozoic:\*\* sand, alluvium, duricrust
+
+\- \*\*Permian:\*\* Paterson Formation
+
+\- \*\*Rudall Complex\*\*
+
+\- \*\*Throssell Range Group\*\*
+
+
+
+The Rudall is older but sits on top of the Throssell in 22 holes, so there's a thrust. It dips about 13° to the southwest. The cover on top is basically flat and pretty thin: the Permian is only about 6 m thick on average and missing in a lot of holes.
+
+
+
+\## Pictures
+
+
+
+| Cross-section | Geological map |
+
+|---|---|
+
+| !\[](images/section\_ew.png) | !\[](images/geological\_map.png) |
+
+
+
+\## Running it
+
+
+
+```
 
 pip install pandas numpy matplotlib scipy scikit-image gempy gempy\_viewer "pyvista\[jupyter]" trame-pyvista plotly jupyterlab
 
-
-
-then run the notebooks in order (01 -> 02 -> 03). paths are relative to the notebooks folder
+```
 
 
 
-todo
+Run the notebooks in order (01 → 02 → 03). Paths are relative to the `notebooks` folder.
 
-\[ ] notebook 4 (export stuff for power bi)
 
-\[ ] power bi dashboard (cover thickness map, drilling stats)
 
-\[ ] requirements.txt
+\## To do
 
-\[ ] maybe add the miles ridge holes next door to make the model bigger
+
+
+\- \[ ] Notebook 4: export tables for Power BI
+
+\- \[ ] Power BI dashboard (cover thickness map, drilling stats)
+
+\- \[ ] `requirements.txt`
+
+\- \[ ] Maybe add the Miles Ridge holes next door to make the model bigger
 
