@@ -18,8 +18,8 @@ Still a work in progress (see the to-do list at the bottom).
 
 **Interactive 3D models** (open in your browser, then drag to rotate and scroll to zoom)
 
-- [Plotly model: surfaces, drillholes and intrusives](https://htmlpreview.github.io/?https://github.com/samayakchakma/wa-exploration-db/blob/main/outputs/mt_sears_3d_plotly.html)
-- [PyVista model: surfaces and drillholes](https://htmlpreview.github.io/?https://github.com/samayakchakma/wa-exploration-db/blob/main/outputs/mt_sears_3d_pyvista.html)
+- [Plotly model: surfaces, drillholes and intrusives](https://samayakchakma.github.io/wa-exploration-db/outputs/mt_sears_3d_plotly.html)
+- [PyVista model: surfaces and drillholes](https://samayakchakma.github.io/wa-exploration-db/outputs/mt_sears_3d_pyvista.html)
 
 If a link is slow or blank, download the file from the [`outputs`](outputs/) folder and open it in a browser.
 
